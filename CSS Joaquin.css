@@ -1,0 +1,68 @@
+/* Reset básico y estilo general */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background-color: #2c2416; /* Color de fondo oscuro tipo sepia */
+    color: #e8e0d9; /* Color de texto crema */
+    line-height: 1.8;
+    padding: 20px;
+    min-height: 100vh;
+    background-image: url('jonas-dm1hYlnx2pQ-unsplash.jpg'); /* Opcional: imagen de fondo */
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: rgba(43, 35, 26, 0.85); /* Fondo semitransparente */
+    padding: 40px;
+    border-radius: 5px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+}
+
+/* Encabezado */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    border-bottom: 1px solid #8a7a63;
+    padding-bottom: 20px;
+}
+
+h1 {
+    font-family: 'Helvetica', sans-serif;
+    font-weight: 300;
+    font-size: 2.5rem;
+    letter-spacing: 3px;
+    color: #d9c7a6;
+}
+
+/* Texto de la historia - ESTA ES LA PARTE MÁS IMPORTANTE */
+#story {
+    font-size: 1.2rem;
+    text-align: justify;
+    min-height: 400px;
+    white-space: pre-line; /* Esta propiedad conserva los saltos de línea */
+}
+
+/* Responsive para móviles */
+@media (max-width: 768px) {
+    .container {
+        padding: 20px;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    #story {
+        font-size: 1.1rem;
+        white-space: pre-line; /* Asegurar que también funcione en móviles */
+    }
+}
